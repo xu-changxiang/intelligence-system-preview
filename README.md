@@ -1,25 +1,19 @@
 # 情报系统 · 概念预览
 
 > [!NOTE]
-> **仅供公开技术参考。合成演示中的图表、记录和案例均为虚构数据。运行截图中的敏感区域已遮盖。**
+> **仅供公开技术参考。图表、委托和事件均为虚构数据。账户、策略和内部信息已遮盖。**
 >
-> **For public technical reference. Sensitive regions in runtime captures are masked, and the separate walkthrough uses synthetic data.**
+> **Concept preview for public technical reference. Charts, orders, and events use synthetic data.**
 
-## 项目构想
+## 工作区预览
 
-以实际情报工作区的简报、事件链和证据详情为参考，展示从信息摘要进入一项事件，再按时间查看后续佐证的使用场景。
+![情报系统工作区合成数据预览](preview.png)
 
-## 运行界面截图
+界面沿用实机的三栏结构。左栏是情报需求，中间是情报流与情报网络，右栏是证据和待核事项。示例事件、时间与记录均为虚构。
 
-取自运行中的情报工作区。画面保留情报需求、情报流与情报网络的布局，需求名称、事件正文、来源及内部记录已遮盖。
+下载仓库后，用浏览器打开 [工作区预览](index.html)。可切换「情报流 / 情报网络」，也可展开每条示例证据。
 
-![情报系统运行界面脱敏截图](running-preview.png)
+## 实机布局参考
 
-## 合成数据演示
-
-![情报系统工作区概念预览](preview.png)
-
-以虚构物流事件为例。左侧显示简报，中间呈现事件发展，右侧列出佐证与仍需核对的事项。
-
-下载后可在浏览器打开 [静态工作区](index.html)。
+实机截图显示实际的面板布局。 [查看脱敏后的布局截图](running-preview.png)
 
